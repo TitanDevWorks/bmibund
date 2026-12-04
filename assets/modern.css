@@ -889,3 +889,15 @@ i[data-ikon] { display: inline-block; width: 1.15em; height: 1.15em; }
   padding: 8px 8px 8px 16px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line-2); box-shadow: var(--shadow);
   font-size: .9rem; max-width: calc(100vw - 32px); }
 .auffrischen-pille::before { content: ""; width: 8px; height: 8px; flex: none; border-radius: 50%; background: var(--gold); }
+
+/* „Webseite von TitanDevWorks“ – gleiche Signatur auf allen Partnerseiten, Farbe über --titan-akzent */
+a.titan-sig { display: inline-flex; align-items: center; gap: 7px; color: inherit; font-size: inherit; text-decoration: none; white-space: nowrap; }
+a.titan-sig img { width: 15px; height: auto; flex: none; margin-left: 1px; opacity: .9; transition: transform .35s cubic-bezier(.2,.8,.2,1), filter .35s, opacity .35s; }
+a.titan-sig b { position: relative; font-weight: 600; letter-spacing: .01em; color: var(--titan-text, #fff); padding-bottom: 2px;
+  background: linear-gradient(90deg, var(--titan-akzent, #e3161b), var(--titan-akzent-2, var(--titan-akzent, #e3161b))) 0 100% / 100% 1px no-repeat; transition: background-size .35s, color .35s; }
+a.titan-sig:hover, a.titan-sig:focus-visible { color: inherit; text-decoration: none; }
+a.titan-sig:hover img, a.titan-sig:focus-visible img { opacity: 1; transform: translateY(-1px) rotate(-6deg) scale(1.08); filter: drop-shadow(0 0 7px rgba(227, 22, 27, .6)); }
+a.titan-sig:hover b, a.titan-sig:focus-visible b { background-size: 100% 2px; }
+@media (prefers-reduced-motion: reduce) { a.titan-sig img, a.titan-sig b { transition: none; } }
+.footer-bottom a.titan-sig { margin-left: auto; color: var(--text-3); text-decoration: none; --titan-akzent: var(--red); --titan-akzent-2: var(--gold); }
+.footer-bottom a.titan-sig b { color: #fff; }
