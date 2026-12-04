@@ -136,6 +136,7 @@
       <div class="footer-bottom">
         <span>© 2026 ${en ? 'Federal Ministry of the Interior and Homeland' : 'Bundesministerium für Inneres und Heimat'}</span>
         <span class="footer-projekt">${en ? 'A project of the Roblox community BDR, not a state body.' : 'Projekt der Roblox-Community BDR, keine staatliche Stelle.'}</span>
+        <a class="titan-sig" href="https://titandevworks.duckdns.org" target="_blank" rel="noopener" title="TitanDevWorks"><span class="titan-sig-vor">${en ? 'Website by' : 'Webseite von'}</span><img src="assets/titan-zeichen.webp" alt="" width="15" height="17" loading="lazy" decoding="async"><b>TitanDevWorks</b></a>
       </div>
       ${en ? `<p class="footer-note">${esc(t('Inhalte aus der Datenbank sind nur auf Deutsch verfügbar.'))}</p>` : ''}
     </div>`;
