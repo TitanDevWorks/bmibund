@@ -12,7 +12,7 @@
     ['presse.html', 'Presse', 'zeitung'],
     ['buergerdialog.html', 'Bürgerdialog', 'dialog']
   ];
-  const BFV = 'https://verfassungsschutz.duckdns.org';
+  const BFV = 'https://verfassungsschutz.titandevworks.duckdns.org';
   const EXTRA = { 'kontakt.html': 'Kontakt', 'termine.html': 'Termine', 'pressefotos.html': 'Pressefotos', 'impressum.html': 'Impressum', 'datenschutz.html': 'Datenschutz' };
   const here = location.pathname.split('/').pop() || 'index.html';
   const en = P.lang === 'en';
